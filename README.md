@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -73,3 +74,7 @@ export default defineConfig([
 ])
 
 ```
+=======
+# studio-ghibli-movies
+Projeto com o objetivo de criar uma página de exposição dos filmes do studio ghibli, utilizando elementos de react
+>>>>>>> 9375d9cea90f4690058f47130a657176ae50b801
