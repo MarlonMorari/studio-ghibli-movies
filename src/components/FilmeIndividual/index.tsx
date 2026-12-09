@@ -105,7 +105,7 @@ export const FilmeIndividual = () => {
                                 <div className="flex items-center gap-2 bg-emerald-950/60 border border-emerald-500/20 rounded-lg px-3 py-2">
                                     <img
                                         className="w-6 h-6 object-contain"
-                                        src="/rotten-tomatoes.png"
+                                        src={`${import.meta.env.BASE_URL}rotten-tomatoes.png`}
                                         alt="Rotten Tomatoes"
                                     />
 

@@ -97,7 +97,7 @@ export const Filmes = () => {
                                     <div className="flex items-center gap-1.5 bg-emerald-950/60 border border-emerald-500/20 rounde-lg px-2 py-1 shrink-0">
                                         {ordenacao === "rt_score" && (
                                             <>
-                                                <img className="w-4 h-4 object-contain" src="/rotten-tomatoes.png" alt="rotten tomatoes" />
+                                                <img className="w-4 h-4 object-contain" src={`${import.meta.env.BASE_URL}rotten-tomatoes.png`} alt="rotten tomatoes" />
                                                 <span className="text-emerald-400 font-bold text-sm">
                                                     {filme.rt_score}%
                                                 </span>
