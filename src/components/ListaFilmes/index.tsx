@@ -56,6 +56,7 @@ export const Filmes = () => {
         <main className="min-h-screen bg-slate-950 text-white px-6 py-12">
             <header className="max-w-7xl mx-auto mb-12 text-center">
                 <p className="text-emerald-400 text-[36px] font-semibold uppercase-tracking-[0.3em] mb-3">Studio Ghibli Collection</p>
+                <p>oi</p>
             </header>
 
             {loading && (
